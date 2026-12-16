@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OEE Learning Portal</title>
+</head>
+
+<body>
+
+    <header>
+        <p>OEE Learning Portal</p>
+        <nav>
+            <ul>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#schedule">Class Schedule</a></li>
+                <li><a href="#feedback">Student Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="courses">
+            <div>
+                <h1>Welcome to Your Learning Portal</h1>
+                <p>Access your study materials and upcoming classes</p>
+            </div>
+
+            <div>
+                <h2>Available Courses</h2>
+                <article>
+                    <h3>HTML Fundamentals</h3>
+                    <p>Learn the structure of web pages.</p>
+                    <a href="html.pdf">Read PDF</a>
+                    <a href="html-video.mp4">Watch Video</a>
+                </article>
+                <article>
+                    <h3>Python & Django</h3>
+                    <p>Learn backend development.</p>
+                    <a href="django.pdf">Read PDF</a>
+                    <a href="django-video.mp4">Watch Video</a>
+                </article>
+            </div>
+        </section>
+        <section id="schedule">
+            <h2>Weekly Class Schedule</h2>
+            <table>
+                <tr>
+                <th>Course</th>
+                <th>Day</th>
+                <th>Time</th>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Monday</td>
+                    <td>9:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Django</td>
+                    <td>Wednesday</td>
+                    <td>9:00 PM</td>
+                </tr>
+
+            </table>
+        </section>
+        <section id="feedback">
+            <h2>Student Feedback</h2>
+            <form action="feedback/" method="post">
+                <label for="name">Full Name:</label><br>
+                <input id="name" type="text" name="fullname" placeholder="Enter you full name" maxlength="100" minlength="3" required><br>
+
+                <label for="email">Email Address</label><br>
+                <input id="email" type="email" name="email" placeholder="student@example.com" required>
+
+                <label for="course">Training Course</label><br>
+                <select name="course" id="course" required>
+                    <option value="">Select a course</option>
+                    <option value="html">HTML Fundamentals</option>
+                    <option value="django">Python & Django</option>
+                </select><br>
+                <label for="message">Message</label><br>
+                <textarea name="message" id="message" placeholder="Your feedback..." required minlength="20" maxlength="500"></textarea>
+                <br>
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 OOE Learning Portal</p>
+    </footer>
+</body>
+
+</html>
