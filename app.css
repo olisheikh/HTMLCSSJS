@@ -1,0 +1,34 @@
+header p {
+    font-style:italic;
+}
+h1, h2 {
+    font-weight:bold;
+}
+nav ul {
+    list-style:none;
+}
+#technical-skills ul {
+    list-style:square;
+}
+nav a {
+    text-decoration: none;
+    font-weight:bold;
+}
+
+section h2 {
+    text-decoration:underline;
+}
+
+header h1 {
+    text-transform:uppercase;
+}
+main h2 {
+    text-transform:capitalize;
+}
+p {
+    font-weight:normal;
+}
+
+.fa-check {
+    color:green;
+}
