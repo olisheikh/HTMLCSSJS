@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="job_portal.css">
+    <title>Software Developer Job Portal</title>
+</head>
+
+<body>
+    <header>
+        <h1>Devcareers</h1>
+        <p>Find your next opportunity in technology</p>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#jobs">Jobs</a></li>
+                <li><a href="#apply">Apply</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <h2>Available Jobs</h2>
+            <article>
+                <h3>Junior Python Developer</h3>
+                <p class="company">TechNova GmbH - Berlin, Germany</p>
+                <p class="des">We are looking for a motivated Python developer to develop backend applications,maintain APIs and
+                    work with out software development team.</p>
+                <p><b> Requirements:</b></p>
+                <ul class="req">
+                    <li>Python</li>
+                    <li>Django</li>
+                    <li>SQL</li>
+                    <li>Git</li>
+                </ul>
+            </article>
+            <hr>
+            <article>
+                <h3>Working Student - Web Developer</h3>
+                <p class="company">CodeBridge GmbH - Bamberg, Germany</p>
+                <p class="des">Join our development team to build and maintain web applications while gaining practical software
+                    engineering experience.</p>
+                <p><b> Requirements:</b></p>
+                <ul class="req">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </article>
+        </section>
+        <hr>
+        <section>
+            <h2>Job Application</h2>
+            <form action="/jobapplication/apply/" method='post'>
+                <label for="name">Full Name</label><br>
+                <input id="name" type="text" placeholder="Enter your full name" minlength="3" maxlength="100"
+                    required><br>
+
+                <label for="email">Email Address</label><br>
+                <input id="email" type="email" placeholder="Enter your email" required><br>
+
+                <label for="position">Select Position</label><br>
+                <select id="position" name="position" required>
+                    <option value="">Choose a position</option>
+                    <option value="junior-python-dev">Junior Python Developer</option>
+                    <option value="working-student-webdev">Working Student - Web Developer</option>
+                </select><br>
+
+                <label for="cv">Upload CV</label><br>
+                <input id="cv" type="file" accept=".pdf, .doc, .docx" required><br><br>
+
+                <input type="radio" name='condition' required>I accept the terms and conditions<br><br>
+                <button type="submit">Submit Application</button>
+            </form>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <h4>Contact Us</h4>
+        <a href="mailto:careers@example.com">careers@example.com</a>
+        <p>&copy; 2026 DevCareers. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
