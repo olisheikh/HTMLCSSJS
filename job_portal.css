@@ -1,0 +1,60 @@
+header {
+    text-align:center;
+}
+header p {
+    font-style:italic;
+}
+
+h1 {
+    font-weight:800;
+    letter-spacing:3px;
+}
+
+h2 {
+    text-decoration:underline;
+    font-weight: 800;
+    letter-spacing:1px;
+}
+
+h3 {
+    font-weight:600;
+    text-transform:capitalize;
+    letter-spacing:.5px;
+}
+
+p {
+    font-weight:400;
+}
+
+h1, h2 {
+    text-transform:uppercase;
+}
+
+ul {
+    list-style:none;
+}
+
+a {
+    text-decoration:none;
+}
+
+label {
+    line-height:2;
+}
+footer {
+    text-align:center;
+}
+
+.des {
+    text-align:justify;
+    line-height:1.6;
+}
+.company {
+    font-style:italic;
+}
+
+.req {
+    list-style:square;
+    line-height:1.8;
+}
+
