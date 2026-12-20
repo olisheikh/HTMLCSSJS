@@ -1,0 +1,66 @@
+header {
+    text-align:center;
+    font-family: "Inter", sans-serif;
+}
+h1 {
+    font-size:36px;
+    font-weight:800;
+    text-transform:uppercase;
+    line-height:1.2;
+    letter-spacing:3px;
+}
+
+h2 {
+    font-size:28px;
+    font-weight:700;
+    text-decoration:underline;
+    text-transform:uppercase;
+    line-height:1.2;
+    letter-spacing:1px;
+}
+
+h3 {
+    font-size:22px;
+    font-weight:600;
+    text-transform:capitalize;
+    line-height:1.2;
+}
+
+nav a {
+    text-decoration:none;
+}
+
+nav ul {
+    list-style:none;
+}
+
+article ul{
+    list-style:square;
+    line-height:1.8;
+}
+
+p {
+    font-size:16px;
+    font-weight:400;
+    line-height:1.6;
+    letter-spacing:normal;
+}
+
+th, td {
+    text-align:center;
+}
+
+.course-info{
+    font-size:14px;
+}
+
+.sub-title{
+    font-style:italic;
+}
+
+footer {
+    text-align:center;
+}
+footer p {
+    font-size:12px;
+}
