@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/ec5896ef03.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="student_learning_dashboard.css">
+    <title>Student Learning Dashboard</title>
+</head>
+
+<body>
+    <header>
+        <h1>OEE Learning</h1>
+        <p class="info">Your personal learning space</p>
+        <nav>
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#mycourses">My Courses</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#support">Support</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section id="dashboard">
+            <h2>Welcome, Alex!</h2>
+            <p class="info">Continue your learning journey and track your achievements.</p>
+
+            <article>
+                <dl>
+                    <dt>Enrolled Courses</dt>
+                    <dd>3</dd>
+                    
+                    <dt>Completed Lessons</dt>
+                    <dd>18</dd>
+                    
+                    <dt>Certificates</dt>
+                    <dd>1</dd>
+                </dl>
+            </article>
+        </section>
+        <hr>
+        <section id="mycourses">
+            <h2>My Courses</h2>
+            <div>
+                <h3>HTML Fundamentals</h3>
+                <p class="info">10 of 10 lessons completed</p>
+                <progress value="10" max="10"></progress>
+                <p>100% completed</p>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">Continue Learning</a>
+            </div>
+            <div>
+                <h3>CSS Fundamentals</h3>
+                <p class="info">6 of 10 lessons completed</p>
+                <progress value="6" max="10"></progress>
+                <p>60% completed</p>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">Continue Learning</a>
+            </div>
+            <div>
+                <h3>Django Backend Development</h3>
+                <p class="info">2 of 10 lessons completed</p>
+                <progress value="2" max="10"></progress>
+                <p>20% completed</p>
+                <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django" target="_blank">Continue Learning</a>
+            </div>
+        </section>
+        <hr>
+        <section id="resources">
+            <h2>Study Resources</h2>
+            <table>
+                <caption>Available learning materials</caption>
+                <tr>
+                    <th scope="col">Resource</th>
+                    <th scope="col">Type</th>
+                    <th scope="col">Action</th>
+                </tr>
+                <tr>
+                    <td>HTML Notes</td>
+                    <td>PDF</td>
+                    <td><a href="resources/html.pdf" target="_blank">Read PDF</a></td>
+                </tr>
+                <tr>
+                    <td>CSS Typography</td>
+                    <td>PDF</td>
+                    <td><a href="resources/css.pdf" target="_blank">Read PDF</a></td>
+                </tr>
+                <tr>
+                    <td>Django Introduction</td>
+                    <td>Video</td>
+                    <td><a href="resources/django.mp4" target="_blank">Watch Video</a></td>
+                </tr>
+            </table>
+        </section>
+        <section>
+            <h2>Upcoming Deadline</h2>
+            <h3>CSS Practical Assignment</h3>
+            <p class="info"><i class="fa-regular fa-calendar" datetime="2026-12-22"></i>22 December 2026</p>
+            <p class="info">Complete your typography practice.</p>
+        </section>
+        <hr>
+        <section id="support">
+            <h2>Report a Problem</h2>
+            <form action="/api/student_learning_dashboard/" method="post" enctype="multipart/form-data">
+                <label for="email">Email:</label><br>
+                <input id="email" type="email" name="email" autocomplete="email" required><br>
+
+                <label for="category">Problem Category</label><br>
+                <select name="category" id="category" required>
+                    <option value="">Select a category</option>
+                    <option value="pdf_not_opening">PDF not opening</option>
+                    <option value="video_not_playing">Video not playing</option>
+                    <option value="others">others</option>
+                </select><br>
+                
+                <fieldset>
+                    <legend>Priority</legend>
+                    <input id="low" type="radio" name="priority" value="low" required>
+                    <label for="low">Low</label><br>
+
+                    <input id="medium" type="radio" name="priority" value="medium" required>
+                    <label for="medium">Medium</label><br>
+
+                    <input id="high" type="radio" name="priority" value="high" required>
+                    <label for="high">High</label><br>
+                </fieldset>
+
+                <label for="describe">Describe your problem:</label><br>
+                <textarea name="describe" id="describe" rows="5" cols="20" placeholder="Explain the issue" required></textarea><br>
+                <label for="screenshot">Attach screenshot(optional)</label><br>
+                <input id="screenshot" type="file" name="screenshot" accept="image/*"><br>
+
+                <input id="confirm-email" type="checkbox" name="confirm_email">
+                <label for="confirm-email">Send me a confirmation email</label><br>
+            
+                <button type="submit">Submit Report</button>
+            </form>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <a href="mailto:support@example.com">support@example.com</a>
+        <p>&copy; 2026 OOE Learning</p>
+    </footer>
+</body>
+
+</html>

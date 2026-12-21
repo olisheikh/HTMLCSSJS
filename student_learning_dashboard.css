@@ -1,0 +1,86 @@
+header {
+    text-align: center;
+}
+
+header p {
+    font-style: italic;
+}
+
+header ul {
+    list-style: none;
+}
+
+header a {
+    text-decoration: none;
+    font-family:Arial, sans-serif;
+
+}
+
+h1 {
+    text-transform: uppercase;
+    font-family: Arial, sans-serif;
+    font-size:36px;
+    font-weight:800;
+    letter-spacing:3px;
+    line-height: 1.2;
+}
+
+h2 {
+    text-transform: uppercase;
+    font-family: Georgia, serif;
+    font-size:28px;
+    font-weight:700;
+    text-decoration:underline;
+    line-height:1.2;
+    letter-spacing:1px;
+}
+
+h3 {
+    font-family: Arial, sans-serif;
+    text-transform:capitalize;
+    font-size:22px;
+    font-weight:600;
+    line-height:1.2;
+    letter-spacing:1px;
+}
+
+p {
+    font-family:Verdana, sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    font-weight:400;
+    letter-spacing:normal;
+}
+
+form input,
+form select,
+form textarea,
+form button {
+    font-family:Verdana, sans-serif;
+}
+
+table {
+    font-family:Arial, sans-serif;
+}
+
+th, td {
+    text-align:center;
+}
+
+footer {
+    text-align:center;
+    font-family: 'Times New Roman', serif;
+}
+
+footer p {
+    font-family:inherit;
+    font-size:12px;
+}
+
+.info {
+    font-style:italic;
+}
+
+label {
+    line-height:2;
+}
