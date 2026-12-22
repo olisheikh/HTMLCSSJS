@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn accessible HTML forms with video lessons, study notes and progress tracking.">
+    <link rel="stylesheet" href="online_lesson_pdf_reader.css">
+    <title>Online Lesson and PDF Reader</title>
+</head>
+
+<body>
+    <header>
+        <h1>OOE Learning</h1>
+        <p>Learn today. Build tomorrow.</p>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#study-notes">Study Notes</a></li>
+                <li><a href="#feedback">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section id="home">
+            <a href="student_learning_dashboard.html">Dashboard</a> > <a href="html_fundamental.html">HTML
+                Fundamentals</a> > <a href="#lesson7">Lesson 07</a>
+        </section>
+        <section id="lesson7">
+            <h2>Lesson 07: Accessible HTML Forms</h2>
+            <p class="instruction">Intructor: Alex Morgan | Duration: 25 minutes</p>
+            <p>Course progress: 7 of 10 lessons</p>
+            <progress value="7" max="10" aria-label="HTML Course Compliction"></progress>
+            <p class="course_complition">70% completed</p>
+        </section>
+        <hr>
+        <section>
+            <h3>Learning Objectives</h3>
+            <ol class="learning_obj">
+                <li>Understand accessible HTML forms.</li>
+                <li>Associate labels with input fields</li>
+                <li>Apply native form validation</li>
+            </ol>
+        </section>
+        <section id="video">
+            <h3>Video Lesson</h3>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/3Uw2Y_fvTIg?si=RST5UONTAHnWPhjt"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+            <figcaption>Video 07 - Understanding accessible forms</figcaption>
+            <a href="https://youtu.be/3Uw2Y_fvTIg" target="_blank">Watch on YouTube</a>
+        </section>
+        <hr>
+        <section id="study-notes">
+            <h3>Study Notes</h3>
+            <object data="https://drive.google.com/file/d/1NoesKbR578MZmg_bq8ZESn2AJMkfPGUn/view?usp=sharing"
+                width="500" height="375" type="application/pdf"><br>
+                <a href="https://drive.google.com/file/d/1NoesKbR578MZmg_bq8ZESn2AJMkfPGUn/view?usp=sharing"
+                    target="_blank">Open PDF in a separate tab</a>
+                <hr>
+        </section>
+        <section>
+            <h3>Lesson Summary</h3>
+            <details class="lesson_summary">
+                <summary> Why are labels important?</summary>
+                <p>Labels provide a clear description of what information is expected in each input field, making the
+                    form easier to use for all users, including those who use screen readers.</p>
+            </details>
+            <details>
+                <summary> When should you use radio buttons?</summary>
+                <p>Use radio buttons when you want to allow users to select only one option from a list of mutually
+                    exclusive choices.</p>
+            </details>
+            <details>
+                <summary> When should you use checkboxes?</summary>
+                <p>Use checkboxes when you want to allow users to select multiple options from a list.</p>
+
+            </details>
+            <hr>
+        </section>
+        <section>
+            <h3>Feedback</h3>
+            <form action="/api/online_lesson_pdf_reader/" method="POST">
+                <fieldset id="diffculty">
+                    <legend>How difficult was this lesson</legend>
+
+                    <input id="easy" type="radio" value="easy" name="difficulty_lavel">
+                    <label for="easy">Easy</label> <br>
+                    <input id="medium" type="radio" value="medium" name="difficulty_lavel">
+                    <label for="medium">Medium</label> <br>
+                    <input id="difficult" type="radio" value="difficult" name="difficulty_lavel">
+                    <label for="difficult">Difficult</label> <br>
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend for="materials" name="materials">Which material did you use?</legend>
+
+                    <input id="materials_video" type="checkbox" value="video_lesson" name="materials">
+                    <label for="materials_video">Video Lesson</label><br>
+                    <input id="materials_pdf" type="checkbox" value="pdf_notes" name="materials">
+                    <label for="materials_pdf">PDF Notes</label><br>
+                    <input id="materials_summary" type="checkbox" value="lesson_summary" name="materials">
+                    <label for="materials_summary">Lesson Summary</label><br>
+                </fieldset><br>
+                <section id="feedback">
+                    <label for="feedback-message" class="required">Your Feedback</label><br>
+                    <textarea name="feedback" id="feedback-message" placeholder="Share your experience" rows="6" cols="20"
+                        required></textarea><br>
+                </section>
+                <input id="completed" type="checkbox" name="completed">
+                <label for="completed">Mark this lesson as completed</label><br>
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <a href="lesson06.html">&lt;- Previous Lesson</a> | <a href="lesson08.html">Next Lesson -&gt;</a>
+        <section>
+            <a href="mailto:support@example.com">support@example.com</a>
+            <p>&copy; 2026 OOE Learning</p>
+        </section>
+    </footer>
+</body>
+
+</html>
