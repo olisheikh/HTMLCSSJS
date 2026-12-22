@@ -1,0 +1,109 @@
+header {
+    text-align: center;
+}
+
+header p {
+    font-style: italic;
+}
+
+h1 {
+    color: #1E3A8A;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 1.2;
+    letter-spacing: 3px;
+}
+
+h2 {
+    color: #334155;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: underline;
+    text-transform: uppercase;
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+h3 {
+    color: #1E3A8A;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 600;
+    text-decoration: underline;
+    text-transform: capitalize;
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+a {
+    color: #2563EB;
+    font-family: Arial, sans-serif;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2563EB;
+}
+
+nav ul {
+    list-style: none;
+}
+
+#video a, #study-notes a {
+    color:#1D4ED8;
+}
+
+p {
+    color: #374151;
+    font-family: Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: normal;
+}
+
+label {
+    font-family: Arial, sans-serif;
+}
+
+footer {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+footer a, footer p {
+    color: #64748B;
+    font-size: 12px;
+    font-family: inherit;
+}
+
+form input,
+form textarea,
+form button {
+    font-family:Arial, sans-serif;
+}
+.instruction {
+    color: #64748B;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.course_complition {
+    color: #15803D;
+}
+
+.required {
+    color: #DC2626;
+}
+
+.learning_obj {
+    list-style: decimal;
+    line-height:1.8;
+}
+
+.lesson_summary {
+    list-style: square;
+}
