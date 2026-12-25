@@ -47,22 +47,33 @@
         </section>
         <section id="video">
             <h3>Video Lesson</h3>
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/3Uw2Y_fvTIg?si=RST5UONTAHnWPhjt"
-                title="YouTube video player" frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
-            <figcaption>Video 07 - Understanding accessible forms</figcaption>
+            <figure>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/3Uw2Y_fvTIg?si=RST5UONTAHnWPhjt"
+                    title="Understanding accessible HTML forms" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe><br>
+                <figcaption>Video 07 - Understanding accessible forms</figcaption>
+            </figure>
             <a href="https://youtu.be/3Uw2Y_fvTIg" target="_blank">Watch on YouTube</a>
         </section>
         <hr>
         <section id="study-notes">
-            <h3>Study Notes</h3>
-            <object data="https://drive.google.com/file/d/1NoesKbR578MZmg_bq8ZESn2AJMkfPGUn/view?usp=sharing"
-                width="500" height="375" type="application/pdf"><br>
-                <a href="https://drive.google.com/file/d/1NoesKbR578MZmg_bq8ZESn2AJMkfPGUn/view?usp=sharing"
-                    target="_blank">Open PDF in a separate tab</a>
-                <hr>
-        </section>
+    <h3>Study Notes</h3>
+
+    <!-- biome-ignore lint/a11y/useAltText: <explanation> -->
+    <object data="pdf/lesson2.pdf"
+            width="500"
+            height="375"
+            type="application/pdf">
+
+        <p>Your browser cannot display this PDF.</p>
+
+    </object>
+
+    <a href="pdf/lesson2.pdf" target="_blank">
+        Open PDF in a separate tab
+    </a>
+</section>
         <section>
             <h3>Lesson Summary</h3>
             <details class="lesson_summary">
@@ -88,7 +99,7 @@
                 <fieldset id="diffculty">
                     <legend>How difficult was this lesson</legend>
 
-                    <input id="easy" type="radio" value="easy" name="difficulty_lavel">
+                    <input id="easy" type="radio" value="easy" name="difficulty_lavel" required>
                     <label for="easy">Easy</label> <br>
                     <input id="medium" type="radio" value="medium" name="difficulty_lavel">
                     <label for="medium">Medium</label> <br>
@@ -97,7 +108,7 @@
                 </fieldset>
                 <br>
                 <fieldset>
-                    <legend for="materials" name="materials">Which material did you use?</legend>
+                    <legend>Which material did you use?</legend>
 
                     <input id="materials_video" type="checkbox" value="video_lesson" name="materials">
                     <label for="materials_video">Video Lesson</label><br>
@@ -107,9 +118,9 @@
                     <label for="materials_summary">Lesson Summary</label><br>
                 </fieldset><br>
                 <section id="feedback">
-                    <label for="feedback-message" class="required">Your Feedback</label><br>
-                    <textarea name="feedback" id="feedback-message" placeholder="Share your experience" rows="6" cols="20"
-                        required></textarea><br>
+                    <label for="feedback-message">Your Feedback <span  class="required">*</span></label><br>
+                    <textarea name="feedback" id="feedback-message" placeholder="Share your experience" rows="6"
+                        cols="20" required></textarea><br>
                 </section>
                 <input id="completed" type="checkbox" name="completed">
                 <label for="completed">Mark this lesson as completed</label><br>
