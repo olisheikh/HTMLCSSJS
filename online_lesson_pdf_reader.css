@@ -17,23 +17,23 @@ h1 {
 }
 
 h2 {
-    color: #334155;
+    color: #1E3A8A;
     font-family: Georgia, serif;
     font-size: 28px;
     font-weight: 700;
     text-decoration: underline;
-    text-transform: uppercase;
+    text-transform: capitalize;
     line-height: 1.2;
     letter-spacing: 1px;
 }
 
 h3 {
-    color: #1E3A8A;
+    color: #334155;
     font-family: Georgia, serif;
     font-size: 22px;
     font-weight: 600;
     text-decoration: underline;
-    text-transform: capitalize;
+    text-transform: uppercase;
     line-height: 1.2;
     letter-spacing: 1px;
 }
@@ -41,6 +41,10 @@ h3 {
 a {
     color: #2563EB;
     font-family: Arial, sans-serif;
+}
+
+figcaption {
+    font-style:italic;
 }
 
 nav a {
@@ -96,7 +100,7 @@ form button {
 }
 
 .required {
-    color: #DC2626;
+    color: red;
 }
 
 .learning_obj {

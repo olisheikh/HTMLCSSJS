@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Course Catalogue and search feature to find courses based on technology, difficulty level, learning materials and duration.">
+    <link rel="stylesheet" href="course_catalogue_search_portal.css">
+    <title>Course Catalogue and Search Portal</title>
+</head>
+
+<body>
+    <header>
+        <h1>OOE Learning</h1>
+        <p>Discover your next learning opportunity</p>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#findcourse">Find Courses</a></li>
+                <li><a href="#availablecourses">Available Courses</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section id="home">
+            <h2>Explore Our Courses</h2>
+            <p>Build practical, job-ready skills with our programming courses</p>
+        </section>
+        <hr>
+        <section id="findcourse">
+            <h3>Find Courses</h3>
+            <form action="/courses/api/" method="GET">
+                <label for="search_course">Search Courses:</label><br>
+                <input id="search_course" type="text" name="course" placeholder="Python, Django, HTML...."><br>
+
+                <label for="technology">Technology</label><br>
+                <select name="technology" id="technology">
+                    <option value="">All Technology</option>
+                    <option value="python">Python</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="java">Java</option>
+                    <option value="csharp">C#</option>
+                </select><br>
+                <fieldset>
+                    <legend>Difficulty Level</legend>
+                    <input type="radio" id="alllevels" name="difficulty" value="all_level">
+                    <label for="alllevels">All Levels</label><br>
+                    <input type="radio" id="beginner" name="difficulty" value="beginner" checked>
+                    <label for="beginner">Beginner</label><br>
+                    <input type="radio" id="intermediate" name="difficulty" value="intermediate">
+                    <label for="intermediate">Intermediate</label><br>
+                    <input type="radio" id="advance" name="difficulty" value="advance">
+                    <label for="advance">Advance</label><br>
+                </fieldset>
+                <fieldset>
+                    <legend>Learning materials</legend>
+                    <input type="radio" id="video" name="video_lesson" value="video_lesson" checked>
+                    <label for="video">Video Lessons</label><br>
+                    <input type="radio" id="pdf_notes" name="pdf_notes" value="pdf_notes">
+                    <label for="pdf_notes">PDF Notes</label><br>
+                    <input type="radio" id="practical" name="practical_exercises" value="practical_exercises">
+                    <label for="practical">Practical Exercises</label><br>
+                </fieldset>
+                <label for="course_duration">Maximum Course Duration(weeks)</label><br>
+                <input type="number" id="course_duration" placeholder="12" name="duration" min="1" max="52" step="1"><br>
+                <label for="sort_by">Sort By</label>
+                <select name="sort" id="sort_by">
+                    <option value="newest_first">Newest First</option>
+                    <option value="oldest_first">Oldest First</option>
+                    <option value="title_asc">Title (A-Z)</option>
+                    <option value="title_desc">Title (Z-A)</option>
+                </select><br>
+                <button type="submit">Search</button>
+                <button type="reset">Reset Filters</button>
+            </form>
+        </section>
+        <hr>
+        <section id="availablecourses">
+            <h3>Available Courses</h3>
+            <p>3 courses found</p>
+
+            <article>
+                <h3>HTML Fundamentals</h3>
+                <p class="course-info">Beginner | 4 weeks</p>
+                <p class="course-ratings">&#x2B50;4.8/5</p>
+                <progress value="4.8" max="5"></progress>
+                <p class="course-description">Learn to build structured and accessible web pages.</p>
+                <div>
+                    <h4>Course Contents</h4>
+                    <ul class="content">
+                        <li>Semantic HTML</li>
+                        <li>Accessible Forms</li>
+                        <li>SEO Basics</li>
+                    </ul>
+                </div>
+                <a href="html_fundamentals.html">View Course</a>
+                <a href="html_fundamentals.pdf" target="_blank" class="download">Download Syllabus</a>
+            </article>
+            <article>
+                <h3>Python Programming</h3>
+                <p class="course-info">Beginner | 8 weeks</p>
+                <p class="course-ratings">&#x2B50;4.9/5</p>
+                <progress value="4.9" max="5"></progress>
+                <p class="course-description">Learn to build structured and accessible web pages.</p>
+                <div>
+                    <h4>Course Contents</h4>
+                    <ul class="content">
+                        <li>Introduction to Python</li>
+                        <li>Variables and Data Types</li>
+                        <li>Control Structures</li>
+                    </ul>
+                </div>
+                <a href="python_programming.html">View Course</a>
+                <a href="python_programming.pdf" target="_blank" class="download">Download Syllabus</a>
+            </article>
+            <article>
+                <h3>Django Backend Development</h3>
+                <p class="course-info">Beginner | 12 weeks</p>
+                <p class="course-ratings">&#x2B50;4.7/5</p>
+                <progress value="4.7" max="5"></progress>
+                <p class="course-description">Learn to build structured and accessible web pages.</p>
+                <div>
+                    <h4>Course Contents</h4>
+                    <ul class="content">
+                        <li>Introduction to Django</li>
+                        <li>Models, Views, and Templates</li>
+                        <li>RESTful APIs</li>
+                    </ul>
+                </div>
+                <a href="django_backend_development.html">View Course</a>
+                <a href="django_backend_development.pdf" target="_blank" class="download">Download Syllabus</a>
+            </article>
+        </section>
+        <section>
+            <ul class="pagination">
+                <li><a href="previous.html">Previous</a></li>
+                <li><a href="1.html">1</a></li>
+                <li><a href="2.html">2</a></li>
+                <li><a href="3.html">3</a></li>
+                <li><a href="next.html">Next</a></li>
+            </ul>
+        </section>
+        <hr>
+        <section id="faq">
+            <h3>Frequently Asked Questions</h3>
+            <details>
+                <summary>Are these courses suitable for beginners?</summary>
+                <p>Yes, all our courses are designed to be beginner-friendly, with no prior experience required.</p>
+            </details>
+            <details>
+                <summary>Can I download the learning materials?</summary>
+                <p>Yes, all our courses provide downloadable resources including PDFs, code samples, and additional reading materials.</p>
+            </details>
+            <details>
+                <summary>Will I receive a certificate upon completion?</summary>
+                <p>Yes, all our courses provide a certificate of completion upon successful completion.</p>
+            </details>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <a href="mailto:support@gmail.com">Contact Support</a>
+        <p>&copy; 2026 OOE Learning</p>
+    </footer>
+</body>
+
+</html>
