@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Course Resource Management Portal to manage the course resources">
+    <link rel="stylesheet" href="course_resource_management_portal.css">
+    <title>Course Resource Management Portal</title>
+</head>
+
+<body>
+    <header>
+        <h1 class="title-cls">OOE Learning</h1>
+        <p class="sologan">Resource Administration Portal</p>
+        <nav>
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#upload">Upload</a></li>
+                <li><a href="#guidelines">Guidelines</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section id="overview">
+            <h2 class="subtitle-cls">Resource Overview</h2>
+            <dl>
+                <dt>Total Resources</dt>
+                <dd>24</dd>
+            </dl>
+            <dl>
+                <dt>Published</dt>
+                <dd>18</dd>
+            </dl>
+            <dl>
+                <dt>Drafts</dt>
+                <dd>6</dd>
+            </dl>
+            <div>
+                <h3>Storage usage</h3>
+                <meter value="650" max="1000" aria-label="Storage Usage"></meter>
+                <p class="storage-info">650 MB of 1,000 MB used</p>
+            </div>
+        </section>
+        <hr>
+        <section id="resources">
+            <h2 class="subtitle-cls">Manage Resources</h2>
+            <form action="/resources/api/" method="GET">
+                <label for="search-resource">Search Resources</label>
+                <input type="search" id="search-resource" name="search_resource" placeholder="Search Resources...">
+                <button type="submit">Search</button>
+            </form>
+
+            <table>
+                <caption>Recently uploaded resources</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Resource Name</th>
+                        <th scope="col">Date</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">HTML Forms</th>
+                        <td><time datetime="2026-12-18">18 Dec 2026</time></td>
+                        <td class="status-published">Published</td>
+                        <!-- biome-ignore lint/a11y/useButtonType: <explanation> -->
+                        <td><a href="resources/html-forms.pdf">View HTML Form PDF</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">CSS Typography</th>
+                        <td><time datetime="2026-12-19">19 Dec 2026</time></td>
+                        <td class="status-published">Published</td>
+                        <!-- biome-ignore lint/a11y/useButtonType: <explanation> -->
+                        <td><a href="resources/css-styling.pdf">View CSS Styling PDF</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Django Models</th>
+                        <td><time datetime="2026-12-20">20 Dec 2026</time></td>
+                        <td class="status-draft">Draft</td>
+                        <!-- biome-ignore lint/a11y/useButtonType: <explanation> -->
+                        <td><a href="resources/django-models.pdf">View Django Models PDF</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <hr>
+        <section id="upload">
+            <h2>Upload New Resource</h2>
+            <form action="api/resource/" method="post" enctype="multipart/form-data">
+                <label for="resource-title">Resource Title <span class="required">*</span></label><br>
+                <input type="text" id="resource-title" maxlength="100" minlength="5" name="resource_title"
+                    placeholder="Enter resource title" required><br>
+                <label for="courses-id">Courses <span class="required">*</span></label>
+                <select name="courses_id" id="courses-id" required>
+                    <option value="">Select a course</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+                </select><br>
+                <fieldset>
+                    <legend>Resource Type</legend>
+
+                    <input type="radio" id="notes" name="resource_type" value="notes" required>
+                    <label for="notes">Notes</label><br>
+                    <input type="radio" id="exercise-sheet" name="resource_type" value="exercise" required>
+                    <label for="exercise-sheet">Exercise Sheet</label><br>
+                    <input type="radio" id="exam-preparation" name="resource_type" value="exam" required>
+                    <label for="exam-preparation">Exam Preparation</label><br>
+                </fieldset>
+                <label for="resource-description">Resource Description <span class="required">*</span></label><br>
+                <textarea name="resource_description" id="resource-description"
+                    placeholder="Describe the learning material..." minlength="20" maxlength="500" rows="5" cols="20"
+                    required></textarea><br>
+
+                <label for="published-date">Published Date <span class="required">*</span></label><br>
+                <input type="date" id="published-date" name="published_date" required><br>
+
+                <label for="upload-pdf">Upload PDF <span class="required">*</span></label><br>
+                <input type="file" id="upload-pdf" name="upload_pdf" accept=".pdf" aria-describedby="pdf-help"
+                    required><br>
+                <p id="pdf-help" class="upload-instructions">Only PDF files are accepted. Maximum file size is 20MB.</p>
+
+                <fieldset>
+                    <legend>Visibility</legend>
+                    <input type="radio" id="published" name="visibility" value="published">
+                    <label for="published">Published</label><br>
+                    <input type="radio" id="draft" name="visibility" value="draft" checked>
+                    <label for="draft">Draft</label><br>
+                </fieldset>
+                <input type="checkbox" id="agreed-terms" name="agreed_terms" required>
+                <label for="agreed-terms">I agree to the terms and conditions</label><br>
+
+                <button type="submit">Upload Resource</button>
+                <button type="reset">Reset Form</button>
+            </form>
+        </section>
+        <hr>
+        <section id="guidelines">
+            <h2 class="subtitle-cls">Upload Guidelines</h2>
+            <ol class="guidelines">
+                <li>Only PDF files are accepted.</li>
+                <li>Maximum file size is 20MB.</li>
+                <li>Use meaningful resource titles.</li>
+                <li>Upload only authorized materials.</li>
+            </ol>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <a href="mailto:contactadministrator@gmail.com">Contact Administrator</a>
+        <p>&copy; 2026 OOE Learning</p>
+    </footer>
+</body>
+
+</html>

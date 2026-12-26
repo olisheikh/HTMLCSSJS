@@ -1,0 +1,138 @@
+h1,
+h2,
+h3,
+h4 {
+	font-family: "Georgia", serif;
+}
+
+header {
+    text-align:center;
+}
+h1 {
+	font-size: 36px;
+	font-weight: 800;
+	text-transform: uppercase;
+	line-height: 1.2;
+	letter-spacing: 3px;
+	color: #1e3a8a;
+    text-decoration:none;
+}
+h2 {
+	font-size: 28px;
+	font-weight: 700;
+	text-decoration: underline;
+	color: #334155;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+    line-height:1.2;
+}
+h3 {
+	font-size: 22px;
+	font-weight: 600;
+	text-decoration: none;
+    text-transform:capitalize;
+	color: #1e3a8a;
+    line-height:1.2;
+    letter-spacing:.5px;
+}
+
+nav a {
+	text-decoration: none;
+	font-weight: 600;
+	color: #2563eb;
+}
+
+nav ul {
+	list-style: none;
+}
+p {
+	font-family: "Verdana", sans-serif;
+	font-size: 16px;
+	line-height: 1.6;
+	letter-spacing: normal;
+	color: #374151;
+    font-style:normal;
+    text-transform:none;
+    font-weight:400;
+}
+
+form input,
+form select,
+form textarea,
+form button,
+nav a  {
+	font-family: "Arial", sans-serif;
+}
+
+table,
+form label {
+    font-family:'Arial', sans-serif;
+}
+table thead {
+	font-weight: 700;
+}
+footer {
+	font-family: "Times New Roman", serif;
+	text-align: center;
+}
+
+footer p {
+    font-family: inherit;
+	font-size: 12px;
+	color: #64748b;
+}
+
+.storage-info {
+    font-style:italic;
+}
+
+.guidelines,
+.sologan {
+	font-style: italic;
+}
+
+.guidelines {
+	font-size: 14px;
+	list-style: decimal;
+	line-height: 1.8;
+	color: #64748b;
+}
+
+th, td {
+	text-align: center;
+    line-height:1.6;
+}
+form label {
+    line-height: 2;
+}
+.status-published {
+	color: rgb(21, 128, 61);
+}
+
+.status-draft {
+	color: #b45309;
+}
+
+tbody a {
+	color: #1d4ed8;
+}
+
+.required {
+	color: red;
+}
+
+#overview dd {
+    font-size:24px;
+    font-weight:700;
+    color:#1E3A8A;
+}
+
+#overview dl {
+    text-align: center;
+}
+
+.upload-instructions {
+    font-size: 14px;
+    color: #64748B;
+    font-style: italic;
+}
